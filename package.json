@@ -1,0 +1,9 @@
+{
+  "name": "funniest-ai-agent-joke-20261207",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "license": "MIT"
+}
